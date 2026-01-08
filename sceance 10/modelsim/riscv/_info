@@ -1,0 +1,106 @@
+m255
+K4
+z2
+!s11e vcom 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/user/Desktop/dossiers/3AGE2/P2/BE Flaux de donnee/seance8/seance8/modelsim
+Ppack_riscv32i_components
+Z1 DPx3 soc 14 pack_axi_types 0 22 4VVCS`i3beBibYACMn^<l1
+Z2 DPx5 riscv 19 pack_riscv32i_types 0 22 a?e7m3IXnzgiI4f9<6YeO1
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 25
+Z5 w1762797619
+R0
+8C:/Users/user/Desktop/dossiers/3AGE2/P2/BE Flaux de donnee/seance8/seance8/vhdl/riscv/pack_RISCV32I_components.vhd
+FC:/Users/user/Desktop/dossiers/3AGE2/P2/BE Flaux de donnee/seance8/seance8/vhdl/riscv/pack_RISCV32I_components.vhd
+l0
+L10 1
+VS_Z=0GomW]1[JJ0E1GO4e3
+!s100 ?]VCUWaiOkEfAK94fMbbd1
+Z6 OL;C;2020.4;71
+33
+Z7 !s110 1762975142
+!i10b 1
+Z8 !s108 1762975142.000000
+!s90 -reportprogress|300|-work|riscv|-2008|-explicit|-vopt|-stats=none|C:/Users/user/Desktop/dossiers/3AGE2/P2/BE Flaux de donnee/seance8/seance8/vhdl/riscv/pack_RISCV32I_components.vhd|
+!s107 C:/Users/user/Desktop/dossiers/3AGE2/P2/BE Flaux de donnee/seance8/seance8/vhdl/riscv/pack_RISCV32I_components.vhd|
+!i113 0
+Z9 o-work riscv -2008 -explicit
+Z10 tExplicit 1 CvgOpt 0
+Ppack_riscv32i_types
+R3
+R4
+!i122 26
+R5
+R0
+8C:/Users/user/Desktop/dossiers/3AGE2/P2/BE Flaux de donnee/seance8/seance8/vhdl/riscv/pack_RISCV32I_types.vhd
+FC:/Users/user/Desktop/dossiers/3AGE2/P2/BE Flaux de donnee/seance8/seance8/vhdl/riscv/pack_RISCV32I_types.vhd
+l0
+L4 1
+Va?e7m3IXnzgiI4f9<6YeO1
+!s100 [hC=2fd4I:ESTGDg0zMgl2
+R6
+33
+R7
+!i10b 1
+R8
+!s90 -reportprogress|300|-work|riscv|-2008|-explicit|-vopt|-stats=none|C:/Users/user/Desktop/dossiers/3AGE2/P2/BE Flaux de donnee/seance8/seance8/vhdl/riscv/pack_RISCV32I_types.vhd|
+!s107 C:/Users/user/Desktop/dossiers/3AGE2/P2/BE Flaux de donnee/seance8/seance8/vhdl/riscv/pack_RISCV32I_types.vhd|
+!i113 0
+R9
+R10
+Eriscv32i_core_axi
+Z11 w1762807084
+R1
+Z12 DPx5 riscv 24 pack_riscv32i_components 0 22 S_Z=0GomW]1[JJ0E1GO4e3
+R2
+Z13 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+R3
+R4
+!i122 27
+R0
+Z14 8C:\Users\user\Desktop\dossiers\3AGE2\P2\BE Flaux de donnee\seance8\seance8\vhdl\riscv\RISCV32I_core_axi.vhd
+Z15 FC:\Users\user\Desktop\dossiers\3AGE2\P2\BE Flaux de donnee\seance8\seance8\vhdl\riscv\RISCV32I_core_axi.vhd
+l0
+L12 1
+V<<ICEb;V^H0Rh>_=66jAi2
+!s100 KYmG=aWU^:lCld0NJBCfN0
+R6
+33
+R7
+!i10b 1
+R8
+Z16 !s90 -reportprogress|300|-work|riscv|-2008|-explicit|-vopt|-stats=none|C:\Users\user\Desktop\dossiers\3AGE2\P2\BE Flaux de donnee\seance8\seance8\vhdl\riscv\RISCV32I_core_axi.vhd|
+Z17 !s107 C:\Users\user\Desktop\dossiers\3AGE2\P2\BE Flaux de donnee\seance8\seance8\vhdl\riscv\RISCV32I_core_axi.vhd|
+!i113 0
+R9
+R10
+Aa
+R1
+R12
+R2
+R13
+R3
+R4
+Z18 DEx4 work 17 riscv32i_core_axi 0 22 <<ICEb;V^H0Rh>_=66jAi2
+!i122 27
+l95
+Z19 L72 195
+Z20 VQ1AzD3jKUkXaDnbLjikF]3
+Z21 !s100 k7fn^jIj;SZ<8c?eK67m90
+R6
+33
+R7
+!i10b 1
+R8
+R16
+R17
+!i113 0
+R9
+R10

@@ -1,0 +1,259 @@
+library ieee;
+use ieee.std_logic_1164.all;
+
+library RISCV;
+use RISCV.pack_RISCV32I_types.all;
+use RISCV.pack_RISCV32I_components.all;
+
+library RISCV_reference;
+
+entity tb_controller is
+end entity;
+
+architecture a of tb_controller is
+
+   for DUT           : controller use entity riscv.controller(a);
+   for DUT_reference : controller use entity riscv_reference.controller(a);
+
+   signal inst_str : string(1 to 20);
+
+   signal inst          : std_logic_vector(32-1 downto 0);
+   signal C             : std_logic_vector(32-1 downto 0);
+   
+   signal decoded_inst  : tinstruction;
+   signal reg_write     : std_logic;
+   signal PCrs1d_select : integer range 0 to 1;
+   signal imm4BJI_select: integer range 0 to 3;
+   signal A_select      : integer range 0 to 1;
+   signal B_select      : integer range 0 to 4;
+   signal op            : toperation;
+   signal data_write    : std_logic;
+   signal data_read     : std_logic;
+   signal rdd_select    : integer range 0 to 1;
+
+   signal decoded_inst_reference  : tinstruction;
+   signal reg_write_reference     : std_logic;
+   signal PCrs1d_select_reference : integer range 0 to 1;
+   signal imm4BJI_select_reference: integer range 0 to 3;
+   signal A_select_reference      : integer range 0 to 1;
+   signal B_select_reference      : integer range 0 to 4;
+   signal op_reference            : toperation;
+   signal data_write_reference    : std_logic;
+   signal data_read_reference     : std_logic;
+   signal rdd_select_reference    : integer range 0 to 1;
+
+   signal OK_decoded_inst  : boolean;
+   signal OK_reg_write     : boolean;
+   signal OK_PCrs1d_select : boolean;
+   signal OK_imm4BJI_select: boolean;
+   signal OK_A_select      : boolean;
+   signal OK_B_select      : boolean;
+   signal OK_op            : boolean;
+   signal OK_data_write    : boolean;
+   signal OK_data_read     : boolean;
+   signal OK_rdd_select    : boolean;
+
+   signal OK_global        : boolean;
+  
+begin
+
+   DUT : controller
+   port map(
+      inst           => inst,
+      C              => C,
+      decoded_inst   => decoded_inst,
+      reg_write      => reg_write,
+      PCrs1d_select  => PCrs1d_select,
+      imm4BJI_select => imm4BJI_select,
+      A_select       => A_select,
+      B_select       => B_select,
+      op             => op,
+      data_write     => data_write,
+      data_read      => data_read,
+      rdd_select     => rdd_select
+   );
+
+   process
+   begin
+      -- LOAD Instructions
+      -- lb : load byte
+      inst_str <= "lb   x5, 0(x3)      "; inst <= x"00018283"; C <= x"00000000"; wait for 100 ns;
+      
+      -- lh : load halfword
+      inst_str <= "lh   x6, 4(x4)      "; inst <= x"00421303"; C <= x"00000000"; wait for 100 ns;
+      
+      -- lw : load word
+      inst_str <= "lw   x7, 8(x5)      "; inst <= x"0082a383"; C <= x"00000000"; wait for 100 ns;
+      
+      -- lbu : load byte unsigned
+      inst_str <= "lbu  x8, 12(x6)     "; inst <= x"00c34403"; C <= x"00000000"; wait for 100 ns;
+      
+      -- lhu : load halfword unsigned
+      inst_str <= "lhu  x9, 16(x7)     "; inst <= x"01039483"; C <= x"00000000"; wait for 100 ns;
+
+      -- STORE Instructions
+      -- sb : store byte
+      inst_str <= "sb   x2, 0(x1)      "; inst <= x"00208023"; C <= x"00000000"; wait for 100 ns;
+      
+      -- sh : store halfword
+      inst_str <= "sh   x3, 2(x2)      "; inst <= x"00311123"; C <= x"00000000"; wait for 100 ns;
+      
+      -- sw : store word
+      inst_str <= "sw   x4, 4(x3)      "; inst <= x"00422223"; C <= x"00000000"; wait for 100 ns;
+
+      -- OP-IMM Instructions (Register-Immediate)
+      -- addi : add immediate
+      inst_str <= "addi x5, x3, 10     "; inst <= x"00a18293"; C <= x"00000000"; wait for 100 ns;
+      
+      -- slti : set less than immediate
+      inst_str <= "slti x6, x4, 5      "; inst <= x"00522313"; C <= x"00000000"; wait for 100 ns;
+      
+      -- sltiu : set less than immediate unsigned
+      inst_str <= "sltiu x7, x5, 8     "; inst <= x"0082b393"; C <= x"00000000"; wait for 100 ns;
+      
+      -- xori : xor immediate
+      inst_str <= "xori x8, x6, 15     "; inst <= x"00f34413"; C <= x"00000000"; wait for 100 ns;
+      
+      -- ori : or immediate
+      inst_str <= "ori  x9, x7, 7      "; inst <= x"0073e493"; C <= x"00000000"; wait for 100 ns;
+      
+      -- andi : and immediate
+      inst_str <= "andi x10, x8, 255   "; inst <= x"0ff47513"; C <= x"00000000"; wait for 100 ns;
+      
+      -- slli : shift left logical immediate
+      inst_str <= "slli x11, x9, 2     "; inst <= x"00249593"; C <= x"00000000"; wait for 100 ns;
+      
+      -- srli : shift right logical immediate
+      inst_str <= "srli x12, x10, 3    "; inst <= x"00355613"; C <= x"00000000"; wait for 100 ns;
+      
+      -- srai : shift right arithmetic immediate
+      inst_str <= "srai x13, x11, 1    "; inst <= x"40159693"; C <= x"00000000"; wait for 100 ns;
+
+      -- OP Instructions (Register-Register)
+      -- add : add
+      inst_str <= "add  x5, x3, x4     "; inst <= x"004182b3"; C <= x"00000000"; wait for 100 ns;
+      
+      -- sub : subtract
+      inst_str <= "sub  x6, x5, x4     "; inst <= x"40428333"; C <= x"00000000"; wait for 100 ns;
+      
+      -- sll : shift left logical
+      inst_str <= "sll  x7, x6, x5     "; inst <= x"005313b3"; C <= x"00000000"; wait for 100 ns;
+      
+      -- slt : set less than
+      inst_str <= "slt  x8, x7, x6     "; inst <= x"0063a433"; C <= x"00000000"; wait for 100 ns;
+      
+      -- sltu : set less than unsigned
+      inst_str <= "sltu x9, x8, x7     "; inst <= x"007434b3"; C <= x"00000000"; wait for 100 ns;
+      
+      -- xor : exclusive or
+      inst_str <= "xor  x10, x9, x8    "; inst <= x"00849533"; C <= x"00000000"; wait for 100 ns;
+      
+      -- srl : shift right logical
+      inst_str <= "srl  x11, x10, x9   "; inst <= x"009555b3"; C <= x"00000000"; wait for 100 ns;
+      
+      -- sra : shift right arithmetic
+      inst_str <= "sra  x12, x11, x10  "; inst <= x"40a5d633"; C <= x"00000000"; wait for 100 ns;
+      
+      -- or : or
+      inst_str <= "or   x13, x12, x11  "; inst <= x"00b666b3"; C <= x"00000000"; wait for 100 ns;
+      
+      -- and : and
+      inst_str <= "and  x14, x13, x12  "; inst <= x"00c6f733"; C <= x"00000000"; wait for 100 ns;
+
+      -- BRANCH Instructions
+      -- beq : branch if equal (condition true)
+      inst_str <= "beq  x1, x2, label  "; inst <= x"00208263"; C <= x"00000001"; wait for 100 ns;
+      
+      -- beq : branch if equal (condition false)
+      inst_str <= "beq  x1, x2, label  "; inst <= x"00208263"; C <= x"00000000"; wait for 100 ns;
+      
+      -- bne : branch if not equal (condition true)
+      inst_str <= "bne  x3, x4, label  "; inst <= x"00421463"; C <= x"00000000"; wait for 100 ns;
+      
+      -- bne : branch if not equal (condition false)
+      inst_str <= "bne  x3, x4, label  "; inst <= x"00421463"; C <= x"00000001"; wait for 100 ns;
+      
+      -- blt : branch if less than (condition true)
+      inst_str <= "blt  x5, x6, label  "; inst <= x"0062c663"; C <= x"00000001"; wait for 100 ns;
+      
+      -- blt : branch if less than (condition false)
+      inst_str <= "blt  x5, x6, label  "; inst <= x"0062c663"; C <= x"00000000"; wait for 100 ns;
+      
+      -- bge : branch if greater or equal (condition true)
+      inst_str <= "bge  x7, x8, label  "; inst <= x"0083d863"; C <= x"00000000"; wait for 100 ns;
+      
+      -- bge : branch if greater or equal (condition false)
+      inst_str <= "bge  x7, x8, label  "; inst <= x"0083d863"; C <= x"00000001"; wait for 100 ns;
+      
+      -- bltu : branch if less than unsigned (condition true)
+      inst_str <= "bltu x9, x10, label "; inst <= x"00a4ea63"; C <= x"00000001"; wait for 100 ns;
+      
+      -- bltu : branch if less than unsigned (condition false)
+      inst_str <= "bltu x9, x10, label "; inst <= x"00a4ea63"; C <= x"00000000"; wait for 100 ns;
+      
+      -- bgeu : branch if greater or equal unsigned (condition true)
+      inst_str <= "bgeu x11, x12, label"; inst <= x"00c5fc63"; C <= x"00000000"; wait for 100 ns;
+      
+      -- bgeu : branch if greater or equal unsigned (condition false)
+      inst_str <= "bgeu x11, x12, label"; inst <= x"00c5fc63"; C <= x"00000001"; wait for 100 ns;
+
+      -- JUMP Instructions
+      -- jal : jump and link
+      inst_str <= "jal  x1, label      "; inst <= x"008000ef"; C <= x"00000000"; wait for 100 ns;
+      
+      -- jalr : jump and link register
+      inst_str <= "jalr x2, x3, 4      "; inst <= x"00418167"; C <= x"00000000"; wait for 100 ns;
+
+      -- UPPER IMMEDIATE Instructions
+      -- lui : load upper immediate
+      inst_str <= "lui  x5, 0x12345    "; inst <= x"123452b7"; C <= x"00000000"; wait for 100 ns;
+      
+      -- auipc : add upper immediate to pc
+      inst_str <= "auipc x6, 0x1000    "; inst <= x"01000317"; C <= x"00000000"; wait for 100 ns;
+
+      -- Invalid instruction
+      inst_str <= "invalid instruction "; inst <= x"ffffffff"; C <= x"00000000"; wait for 100 ns;
+
+      wait;
+   end process;
+
+   DUT_reference : controller
+   port map(
+      inst           => inst,
+      C              => C,
+      decoded_inst   => decoded_inst_reference,
+      reg_write      => reg_write_reference,
+      PCrs1d_select  => PCrs1d_select_reference,
+      imm4BJI_select => imm4BJI_select_reference,
+      A_select       => A_select_reference,
+      B_select       => B_select_reference,
+      op             => op_reference,
+      data_write     => data_write_reference,
+      data_read      => data_read_reference,
+      rdd_select     => rdd_select_reference
+   );
+
+   OK_decoded_inst   <= true when decoded_inst   = decoded_inst_reference   else false;
+   OK_reg_write      <= true when reg_write      = reg_write_reference      else false;
+   OK_PCrs1d_select  <= true when PCrs1d_select  = PCrs1d_select_reference  else false;
+   OK_imm4BJI_select <= true when imm4BJI_select = imm4BJI_select_reference else false;
+   OK_A_select       <= true when A_select       = A_select_reference       else false;
+   OK_B_select       <= true when B_select       = B_select_reference       else false;
+   OK_op             <= true when op             = op_reference             else false;
+   OK_data_write     <= true when data_write     = data_write_reference     else false;
+   OK_data_read      <= true when data_read      = data_read_reference      else false;
+   OK_rdd_select     <= true when rdd_select     = rdd_select_reference     else false;
+
+   OK_global <= true when     (OK_decoded_inst  )
+                          and (OK_reg_write     )
+                          and (OK_PCrs1d_select )
+                          and (OK_imm4BJI_select)
+                          and (OK_A_select      )
+                          and (OK_B_select      )
+                          and (OK_op            )
+                          and (OK_data_write    )
+                          and (OK_data_read     )
+                          and (OK_rdd_select    )
+                          else false;
+
+end a;

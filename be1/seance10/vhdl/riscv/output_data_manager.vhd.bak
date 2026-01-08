@@ -1,0 +1,59 @@
+library ieee;
+use ieee.std_logic_1164.all;
+
+library RISCV;
+use RISCV.pack_RISCV32I_types.all;
+
+entity output_data_manager is
+   port(
+      inst     : in  std_logic_vector(32-1 downto 0);
+      data_in  : in  std_logic_vector(32-1 downto 0);
+      data_out : out std_logic_vector(32-1 downto 0)
+   );
+end entity;
+
+architecture a of output_data_manager is
+
+   signal funct3   : std_logic_vector(2 downto 0);
+
+begin
+
+   funct3 <= inst(14 downto 12);
+
+   process(funct3, data_in)
+   begin
+      case funct3 is
+
+         -- LB : Load Byte (sign extended)
+when "000" =>
+    data_out(7 downto 0)   <= data_in(7 downto 0);
+    data_out(31 downto 8)  <= (others => data_in(7));
+
+-- LH : Load Halfword (sign extended)
+when "001" =>
+    data_out(15 downto 0)  <= data_in(15 downto 0);
+    data_out(31 downto 16) <= (others => data_in(15));
+
+-- LW : Load Word
+when "010" =>
+    data_out <= data_in;
+
+-- LBU : Load Byte Unsigned (zero extended)
+when "100" =>
+    data_out(7 downto 0)   <= data_in(7 downto 0);
+    data_out(31 downto 8)  <= (others => '0');
+
+-- LHU : Load Halfword Unsigned (zero extended)
+when "101" =>
+    data_out(15 downto 0)  <= data_in(15 downto 0);
+    data_out(31 downto 16) <= (others => '0');
+
+-- Default
+when others =>
+    data_out <= data_in;
+
+
+      end case;
+   end process;
+
+end a;

@@ -1,0 +1,83 @@
+m255
+K4
+z2
+!s11e vcom 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/SoC/seance11/seance10/modelsim
+Ecopro_axi
+Z0 w1764830655
+Z1 DPx5 copro 21 pack_copro_components 0 22 9]3jUg9o1W?MQ81l1g>S]0
+Z2 DPx3 soc 14 pack_axi_types 0 22 4VVCS`i3beBibYACMn^<l1
+Z3 DPx4 ieee 16 std_logic_textio 0 22 8]8<fKiYoHe;_IDO3kmNH2
+Z4 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z5 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z6 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 11
+Z7 dC:/Users/MTi/Desktop/bearchitecture/Sceance10_BE/modelsim
+Z8 8C:/Users/MTi/Desktop/bearchitecture/Sceance10_BE/vhdl/copro/copro_axi.vhd
+Z9 FC:/Users/MTi/Desktop/bearchitecture/Sceance10_BE/vhdl/copro/copro_axi.vhd
+l0
+L13 1
+V3MSCfXL_mQ7ezGc]2XVC53
+!s100 6;bU3jl;BFXM0WX7dP5Qk0
+Z10 OL;C;2021.1;73
+33
+Z11 !s110 1764832475
+!i10b 1
+Z12 !s108 1764832475.000000
+Z13 !s90 -reportprogress|300|-work|copro|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/Sceance10_BE/vhdl/copro/copro_axi.vhd|
+Z14 !s107 C:/Users/MTi/Desktop/bearchitecture/Sceance10_BE/vhdl/copro/copro_axi.vhd|
+!i113 0
+Z15 o-work copro -2008 -explicit
+Z16 tExplicit 1 CvgOpt 0
+Aa
+R1
+R2
+R3
+R4
+R5
+R6
+Z17 DEx4 work 9 copro_axi 0 22 3MSCfXL_mQ7ezGc]2XVC53
+!i122 11
+l59
+Z18 L47 133
+Z19 VLL2jFZcXTZ2QB67@@5oBc1
+Z20 !s100 W8>4Z_NmjN>ACQD^hYoQm1
+R10
+33
+R11
+!i10b 1
+R12
+R13
+R14
+!i113 0
+R15
+R16
+Ppack_copro_components
+R2
+R5
+R6
+!i122 10
+R0
+R7
+8C:/Users/MTi/Desktop/bearchitecture/Sceance10_BE/vhdl/copro/pack_copro_components.vhd
+FC:/Users/MTi/Desktop/bearchitecture/Sceance10_BE/vhdl/copro/pack_copro_components.vhd
+l0
+L7 1
+V9]3jUg9o1W?MQ81l1g>S]0
+!s100 inRnK9NFKUb<oXDncegiG1
+R10
+33
+R11
+!i10b 1
+R12
+!s90 -reportprogress|300|-work|copro|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/Sceance10_BE/vhdl/copro/pack_copro_components.vhd|
+!s107 C:/Users/MTi/Desktop/bearchitecture/Sceance10_BE/vhdl/copro/pack_copro_components.vhd|
+!i113 0
+R15
+R16

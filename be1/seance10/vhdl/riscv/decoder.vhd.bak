@@ -1,0 +1,40 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.numeric_std.all;
+
+entity decoder is
+   port(
+      inst : in  std_logic_vector(32-1 downto 0);
+      rs1a : out std_logic_vector( 5-1 downto 0);
+      rs2a : out std_logic_vector( 5-1 downto 0);
+      rda  : out std_logic_vector( 5-1 downto 0);
+      immI : out std_logic_vector(32-1 downto 0);
+      immS : out std_logic_vector(32-1 downto 0);
+      immB : out std_logic_vector(32-1 downto 0);
+      immU : out std_logic_vector(32-1 downto 0);
+      immJ : out std_logic_vector(32-1 downto 0)
+   );
+end entity;
+
+architecture a of decoder is
+   
+begin
+
+   
+   rs1a <= inst(19 downto 15);
+   
+   rs2a <= -- Compléter...
+   
+   rda  <= -- Compléter...
+
+   immI <= std_logic_vector(resize(signed(inst(31 downto 20)),32));
+      
+   immS <= -- Compléter...
+   
+   immB <= -- Compléter...
+   
+   immU <= -- Compléter...
+   
+   immJ <= -- Compléter...
+
+end a;

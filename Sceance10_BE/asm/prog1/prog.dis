@@ -1,0 +1,54 @@
+
+prog.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .program:
+
+00000000 <_start>:
+   0:	10000517          	auipc	a0,0x10000
+   4:	00050513          	mv	a0,a0
+   8:	10000597          	auipc	a1,0x10000
+   c:	00458593          	addi	a1,a1,4 # 1000000c <fin_message>
+  10:	30000617          	auipc	a2,0x30000
+  14:	ff060613          	addi	a2,a2,-16 # 30000000 <uart_tx>
+
+00000018 <loop>:
+  18:	00050a03          	lb	s4,0(a0) # 10000000 <message>
+  1c:	01460023          	sb	s4,0(a2)
+  20:	00150513          	addi	a0,a0,1
+  24:	feb54ae3          	blt	a0,a1,18 <loop>
+
+00000028 <end>:
+  28:	0000006f          	j	28 <end>
+
+Disassembly of section .constants:
+
+10000000 <message>:
+10000000:	6f42                	.insn	2, 0x6f42
+10000002:	6a6e                	.insn	2, 0x6a6e
+10000004:	2172756f          	jal	a0,10027a1a <fin_message+0x27a0e>
+10000008:	000a                	.insn	2, 0x000a
+	...
+
+Disassembly of section .uart:
+
+30000000 <uart_tx>:
+	...
+
+30000001 <uart_rx>:
+	...
+
+Disassembly of section .riscv.attributes:
+
+00000000 <.riscv.attributes>:
+   0:	1941                	.insn	2, 0x1941
+   2:	0000                	.insn	2, 0x0000
+   4:	7200                	.insn	2, 0x7200
+   6:	7369                	.insn	2, 0x7369
+   8:	01007663          	bgeu	zero,a6,14 <_start+0x14>
+   c:	0000000f          	fence	unknown,unknown
+  10:	7205                	.insn	2, 0x7205
+  12:	3376                	.insn	2, 0x3376
+  14:	6932                	.insn	2, 0x6932
+  16:	7032                	.insn	2, 0x7032
+  18:	0031                	.insn	2, 0x0031

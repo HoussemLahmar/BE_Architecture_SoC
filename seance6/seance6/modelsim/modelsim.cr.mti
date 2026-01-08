@@ -1,0 +1,170 @@
+../vhdl/riscv/RegBank.vhd {1 {vcom -work RISCV -2002 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/riscv/RegBank.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity RegBank
+-- Compiling architecture a of RegBank
+
+} {} {}} ../vhdl/riscv/alu.vhd {1 {vcom -work RISCV -2002 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/riscv/ALU.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package pack_RISCV32I_types
+-- Compiling entity ALU
+-- Compiling architecture a of ALU
+
+} {} {}} ../vhdl/riscv/controller.vhd {1 {vcom -work riscv -2002 -explicit -vopt -stats=none {C:\Users\MTi\Desktop\bearchitecture\seance6\seance6\vhdl\riscv\controller.vhd}
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package pack_RISCV32I_types
+-- Compiling entity controller
+-- Compiling architecture a of controller
+
+} {} {}} ../vhdl/riscv/BE_generator.vhd {1 {vcom -work RISCV -2002 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/riscv/BE_generator.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package pack_RISCV32I_types
+-- Compiling entity BE_generator
+-- Compiling architecture a of BE_generator
+
+} {} {}} ../vhdl/riscv/trace_generator.vhd {1 {vcom -work RISCV -2008 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/riscv/trace_generator.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package std_logic_textio
+-- Compiling entity trace_generator
+-- Compiling architecture a of trace_generator
+
+} {} {}} ../vhdl/riscv/RISCV32I_core.vhd {1 {vcom -work RISCV -2002 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/riscv/RISCV32I_core.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package pack_RISCV32I_types
+-- Loading package pack_RISCV32I_components
+-- Compiling entity RISCV32I_core
+-- Compiling architecture a of RISCV32I_core
+
+} {} {}} ../vhdl/riscv/pack_RISCV32I_types.vhd {1 {vcom -work RISCV -2002 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/riscv/pack_RISCV32I_types.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling package pack_RISCV32I_types
+
+} {} {}} ../vhdl/riscv/pack_RISCV32I_components.vhd {1 {vcom -work RISCV -2002 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/riscv/pack_RISCV32I_components.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package pack_RISCV32I_types
+-- Compiling package pack_RISCV32I_components
+
+} {} {}} ../vhdl/soc/ibus.vhd {1 {vcom -work SOC -2008 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/soc/ibus.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity ibus
+-- Compiling architecture a of ibus
+
+} {} {}} ../vhdl/riscv/input_data_manager.vhd {1 {vcom -work RISCV -2002 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/riscv/input_data_manager.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package pack_RISCV32I_types
+-- Compiling entity input_data_manager
+-- Compiling architecture a of input_data_manager
+
+} {} {}} ../vhdl/soc/dbus.vhd {1 {vcom -work SOC -2008 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/soc/dbus.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity dbus
+-- Compiling architecture a of dbus
+
+} {} {}} ../vhdl/riscv/output_data_manager.vhd {1 {vcom -work RISCV -2002 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/riscv/output_data_manager.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package pack_RISCV32I_types
+-- Compiling entity output_data_manager
+-- Compiling architecture a of output_data_manager
+
+} {} {}} ../vhdl/soc/soc1.vhd {1 {vcom -work SOC -2008 -explicit -vopt -stats=none {C:\Users\MTi\Desktop\bearchitecture\seance6\seance6\vhdl\soc\soc1.vhd}
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package pack_RISCV32I_types
+-- Loading package pack_RISCV32I_components
+-- Loading package pack_soc_components
+-- Compiling entity soc1
+-- Compiling architecture a of soc1
+
+} {} {}} ../vhdl/soc/pack_soc_components.vhd {1 {vcom -work SOC -2008 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/soc/pack_soc_components.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling package pack_soc_components
+
+} {} {}} ../vhdl/riscv/decoder.vhd {1 {vcom -work RISCV -2002 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/riscv/decoder.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity decoder
+-- Compiling architecture a of decoder
+
+} {} {}} ../vhdl/soc/ROM_2pNx4.vhd {1 {vcom -work SOC -2008 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/soc/ROM_2pNx4.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity ROM_2pNx4
+-- Compiling architecture a of ROM_2pNx4
+
+} {} {}} ../vhdl/soc/RAM_2pNx4.vhd {1 {vcom -work SOC -2008 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/soc/RAM_2pNx4.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity RAM_2pNx4
+-- Compiling architecture a of RAM_2pNx4
+
+} {} {}} ../vhdl/soc/tb_soc1.vhd {1 {vcom -work SOC -2008 -explicit -vopt -stats=none C:/Users/MTi/Desktop/bearchitecture/seance6/seance6/vhdl/soc/tb_soc1.vhd
+QuestaSim-64 vcom 2021.1 Compiler 2021.01 Jan 19 2021
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package pack_RISCV32I_types
+-- Loading package pack_RISCV32I_components
+-- Loading package pack_soc_components
+-- Compiling entity tb_soc1
+-- Compiling architecture a of tb_soc1
+
+} {} {}}

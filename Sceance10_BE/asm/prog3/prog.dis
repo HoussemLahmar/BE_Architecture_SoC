@@ -1,0 +1,50 @@
+
+prog.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .program:
+
+00000000 <_start>:
+   0:	20000517          	auipc	a0,0x20000
+   4:	00050513          	mv	a0,a0
+   8:	30000617          	auipc	a2,0x30000
+   c:	ff860613          	addi	a2,a2,-8 # 30000000 <uart_rx>
+
+00000010 <boucle_lecture>:
+  10:	00060a03          	lb	s4,0(a2)
+  14:	01450023          	sb	s4,0(a0) # 20000000 <message_recu>
+  18:	000a0663          	beqz	s4,24 <fin_lecture>
+  1c:	00150513          	addi	a0,a0,1
+  20:	ff1ff06f          	j	10 <boucle_lecture>
+
+00000024 <fin_lecture>:
+  24:	0000006f          	j	24 <fin_lecture>
+
+Disassembly of section .constants:
+
+10000000 <vide>:
+10000000:	0000                	.insn	2, 0x0000
+	...
+
+Disassembly of section .uart:
+
+30000000 <uart_rx>:
+	...
+
+30000001 <uart_tx>:
+	...
+
+Disassembly of section .riscv.attributes:
+
+00000000 <.riscv.attributes>:
+   0:	1941                	.insn	2, 0x1941
+   2:	0000                	.insn	2, 0x0000
+   4:	7200                	.insn	2, 0x7200
+   6:	7369                	.insn	2, 0x7369
+   8:	01007663          	bgeu	zero,a6,14 <boucle_lecture+0x4>
+   c:	0000000f          	fence	unknown,unknown
+  10:	7205                	.insn	2, 0x7205
+  12:	3376                	.insn	2, 0x3376
+  14:	6932                	.insn	2, 0x6932
+  16:	7032                	.insn	2, 0x7032
+  18:	0031                	.insn	2, 0x0031

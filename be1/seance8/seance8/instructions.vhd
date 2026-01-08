@@ -1,0 +1,3 @@
+Développer, le processus combinatoire de la FSM de la ROM (fichier ROM_2pNx4s_axi.vhd) et celui de la RAM (fichier RAM_2pNx4s_axi.vhd), conformément au diagrammes d'états donnés en figures.
+Pour cela, vous pourrez vous inspirer du processus compibnatoire de la FSM du RISCV (fichier RISCV32I_core_axi.vhd), ainsi que du diagramme associé.
+Vous créerez un projet modelsim mnimaliste, afin de vous assurer que les fichiers vhdl que vous avez modifiés se compilent correctement.

@@ -1,0 +1,318 @@
+m255
+K4
+z2
+!s11e vcom 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dF:/2021-2022/3AGE2/BE1_GR2/modelsim
+Ealu
+Z0 w1664444708
+Z1 DPx5 riscv 19 pack_riscv32i_types 0 22 ieKOf;EBgLf<XBmT[;CTJ2
+Z2 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 43
+Z5 dJ:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/modelsim
+Z6 8J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/ALU.vhd
+Z7 FJ:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/ALU.vhd
+l0
+L8 1
+VjmnG_IF`9=6kbSh_=KX^h2
+!s100 oVc3k1@Mjb22Q>C@oYgb[2
+Z8 OL;C;2020.4;71
+32
+Z9 !s110 1758968999
+!i10b 1
+Z10 !s108 1758968999.000000
+Z11 !s90 -reportprogress|300|-work|RISCV_reference|-2002|-explicit|-vopt|-stats=none|J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/ALU.vhd|
+Z12 !s107 J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/ALU.vhd|
+!i113 0
+Z13 o-work RISCV_reference -2002 -explicit
+Z14 tExplicit 1 CvgOpt 0
+Aa
+R1
+R2
+R3
+R4
+DEx4 work 3 alu 0 22 jmnG_IF`9=6kbSh_=KX^h2
+!i122 43
+l20
+L17 48
+VIBL6W4_bfc@N[RW8k?dmE1
+!s100 gi4UVaf9UT:;G`UGim``i1
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+Ebe_generator
+Z15 w1758353084
+R1
+R3
+R4
+!i122 44
+R5
+Z16 8J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/BE_generator.vhd
+Z17 FJ:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/BE_generator.vhd
+l0
+L7 1
+VlB?7<W]RY0@2JG?Dj8^Y=2
+!s100 9i=:[QH[iNLl:Doa2L9lf2
+R8
+32
+R9
+!i10b 1
+R10
+Z18 !s90 -reportprogress|300|-work|RISCV_reference|-2002|-explicit|-vopt|-stats=none|J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/BE_generator.vhd|
+Z19 !s107 J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/BE_generator.vhd|
+!i113 0
+R13
+R14
+Aa
+R1
+R3
+R4
+DEx4 work 12 be_generator 0 22 lB?7<W]RY0@2JG?Dj8^Y=2
+!i122 44
+l20
+L15 76
+VRH?HYPmIY9_XSWlgof@an1
+!s100 XNM=OW;7GHk6I;D<o]TSz0
+R8
+32
+R9
+!i10b 1
+R10
+R18
+R19
+!i113 0
+R13
+R14
+Econtroller
+Z20 w1758906780
+R1
+R2
+R3
+R4
+!i122 48
+R5
+Z21 8J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/controller.vhd
+Z22 FJ:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/controller.vhd
+l0
+L8 1
+VQkU:l3ohk9@T@M9bi;0l@0
+!s100 W93DIP<SO7jV<dLNa0odI0
+R8
+32
+Z23 !s110 1758969000
+!i10b 1
+Z24 !s108 1758969000.000000
+Z25 !s90 -reportprogress|300|-work|RISCV_reference|-2002|-explicit|-vopt|-stats=none|J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/controller.vhd|
+Z26 !s107 J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/controller.vhd|
+!i113 0
+R13
+R14
+Aa
+R1
+R2
+R3
+R4
+Z27 DEx4 work 10 controller 0 22 QkU:l3ohk9@T@M9bi;0l@0
+!i122 48
+l31
+Z28 L25 151
+Z29 VX^=^^<U`aFCC4PfzfT5>d1
+Z30 !s100 HG>iRkU[ZAf[X[?W=80>U2
+R8
+32
+R23
+!i10b 1
+R24
+R25
+R26
+!i113 0
+R13
+R14
+Edecoder
+Z31 w1758968922
+R2
+R3
+R4
+!i122 47
+R5
+Z32 8J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/decoder.vhd
+Z33 FJ:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/decoder.vhd
+l0
+L5 1
+VPd5HVN3PU9eOQHCOfi]e]0
+!s100 ;FI;kf=P;8B`ZDWzKF<NB2
+R8
+32
+R23
+!i10b 1
+R24
+Z34 !s90 -reportprogress|300|-work|RISCV_reference|-2002|-explicit|-vopt|-stats=none|J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/decoder.vhd|
+Z35 !s107 J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/decoder.vhd|
+!i113 0
+R13
+R14
+Aa
+R2
+R3
+R4
+DEx4 work 7 decoder 0 22 Pd5HVN3PU9eOQHCOfi]e]0
+!i122 47
+l21
+L19 21
+V_;Ac6kC6=oaZG_<gR2kO`0
+!s100 ?XnH71[gacF36DN?CmC?@2
+R8
+32
+R23
+!i10b 1
+R24
+R34
+R35
+!i113 0
+R13
+R14
+Einput_data_manager
+Z36 w1758358593
+R1
+R2
+R3
+R4
+!i122 45
+R5
+Z37 8J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/input_data_manager.vhd
+Z38 FJ:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/input_data_manager.vhd
+l0
+L8 1
+VOUe@Y:9=4MBL3aQfSC_hn3
+!s100 OBlNPEWP2<B5e[J[V8MAo1
+R8
+32
+R9
+!i10b 1
+R10
+Z39 !s90 -reportprogress|300|-work|RISCV_reference|-2002|-explicit|-vopt|-stats=none|J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/input_data_manager.vhd|
+Z40 !s107 J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/input_data_manager.vhd|
+!i113 0
+R13
+R14
+Aa
+R1
+R2
+R3
+R4
+DEx4 work 18 input_data_manager 0 22 OUe@Y:9=4MBL3aQfSC_hn3
+!i122 45
+l21
+L17 45
+V45_:1mYhEU@a815`W67j20
+!s100 dTXh6I<El@A]lZ@EiG]6Z0
+R8
+32
+R9
+!i10b 1
+R10
+R39
+R40
+!i113 0
+R13
+R14
+Eoutput_data_manager
+Z41 w1758358067
+R1
+R3
+R4
+!i122 46
+R5
+Z42 8J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/output_data_manager.vhd
+Z43 FJ:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/output_data_manager.vhd
+l0
+L7 1
+VkAnQi1dT0[1mXkI2G5P7f1
+!s100 CTol[UeBiNXFMn3HTmj@i2
+R8
+32
+R9
+!i10b 1
+R10
+Z44 !s90 -reportprogress|300|-work|RISCV_reference|-2002|-explicit|-vopt|-stats=none|J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/output_data_manager.vhd|
+Z45 !s107 J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/output_data_manager.vhd|
+!i113 0
+R13
+R14
+Aa
+R1
+R3
+R4
+DEx4 work 19 output_data_manager 0 22 kAnQi1dT0[1mXkI2G5P7f1
+!i122 46
+l19
+L15 25
+V_hI_0zB>31R6?3Z_9MW`a1
+!s100 ZPaX9hDeJ4PC6YH]3nznh2
+R8
+32
+R9
+!i10b 1
+R10
+R44
+R45
+!i113 0
+R13
+R14
+Eregbank
+Z46 w1757499511
+R2
+R3
+R4
+!i122 42
+R5
+Z47 8J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/RegBank.vhd
+Z48 FJ:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/RegBank.vhd
+l0
+L5 1
+Vi1VYN:Ie=6M3hQfm`2dUc0
+!s100 0iaQ8kP6d?l5S9::oW9l83
+R8
+32
+R9
+!i10b 1
+R10
+Z49 !s90 -reportprogress|300|-work|RISCV_reference|-2002|-explicit|-vopt|-stats=none|J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/RegBank.vhd|
+Z50 !s107 J:/2025-2026/3age2/BE1/Pour_les_enseignants/BE1/seance4/vhdl_reference/riscv/RegBank.vhd|
+!i113 0
+R13
+R14
+Aa
+R2
+R3
+R4
+DEx4 work 7 regbank 0 22 i1VYN:Ie=6M3hQfm`2dUc0
+!i122 42
+l30
+L24 27
+V@26S??=1C=^ID[9f0RQl03
+!s100 4Odn6oCQTj@J6A_i=ZF0:1
+R8
+32
+R9
+!i10b 1
+R10
+R49
+R50
+!i113 0
+R13
+R14

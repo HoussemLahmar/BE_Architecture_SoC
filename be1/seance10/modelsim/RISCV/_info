@@ -1,0 +1,507 @@
+m255
+K4
+z2
+!s11e vcom 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/MTi/Desktop/bearchitecture/be1/seance10/modelsim
+Ealu
+Z1 w1764830655
+Z2 DPx5 riscv 19 pack_riscv32i_types 0 22 2f88gz1N91=DnIl6fo]:R1
+Z3 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z4 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z5 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 2
+R0
+Z6 8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/ALU.vhd
+Z7 FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/ALU.vhd
+l0
+L8 1
+VhBo1ELS6<l0OW<G:Ze4e81
+!s100 hK[iQGdhdTUo@R9[bP_Bn1
+Z8 OL;C;2021.1;73
+33
+Z9 !s110 1764839138
+!i10b 1
+Z10 !s108 1764839138.000000
+Z11 !s90 -reportprogress|300|-work|riscv|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/ALU.vhd|
+Z12 !s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/ALU.vhd|
+!i113 0
+Z13 o-work riscv -2008 -explicit
+Z14 tExplicit 1 CvgOpt 0
+Aa
+R2
+R3
+R4
+R5
+DEx4 work 3 alu 0 22 hBo1ELS6<l0OW<G:Ze4e81
+!i122 2
+l21
+L17 77
+VMGQ52cHlYnQCU4f8Oki8F3
+!s100 OE6MUY<j98[^1H[ME8b@H2
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+Ebe_generator
+R1
+R2
+R4
+R5
+!i122 3
+R0
+Z15 8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/BE_generator.vhd
+Z16 FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/BE_generator.vhd
+l0
+L7 1
+Vlg_QbGGh<Z>I@EPo<DKd41
+!s100 PUNm;6b@b6T8n^ngHMhgm0
+R8
+33
+Z17 !s110 1764839139
+!i10b 1
+R10
+Z18 !s90 -reportprogress|300|-work|riscv|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/BE_generator.vhd|
+Z19 !s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/BE_generator.vhd|
+!i113 0
+R13
+R14
+Aa
+R2
+R4
+R5
+DEx4 work 12 be_generator 0 22 lg_QbGGh<Z>I@EPo<DKd41
+!i122 3
+l20
+L15 91
+ViTE=0fR8hjX55Po>B7CM<2
+!s100 GB@Dh9;^<DOA0H4S1WKLo0
+R8
+33
+R17
+!i10b 1
+R10
+R18
+R19
+!i113 0
+R13
+R14
+Econtroller
+R1
+R2
+R3
+R4
+R5
+!i122 4
+R0
+Z20 8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/controller.vhd
+Z21 FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/controller.vhd
+l0
+L8 1
+Vhc2LM1:2mQM17bg<>b4zB0
+!s100 ]?QX5L5XXoA=Ucc`hN84E2
+R8
+33
+R17
+!i10b 1
+Z22 !s108 1764839139.000000
+Z23 !s90 -reportprogress|300|-work|riscv|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/controller.vhd|
+Z24 !s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/controller.vhd|
+!i113 0
+R13
+R14
+Aa
+R2
+R3
+R4
+R5
+DEx4 work 10 controller 0 22 hc2LM1:2mQM17bg<>b4zB0
+!i122 4
+l31
+L25 135
+V[0:OKK=jHAeBSe5VamE=Q2
+!s100 U>5z:XK4[LR>Z69mkF5l[1
+R8
+33
+R17
+!i10b 1
+R22
+R23
+R24
+!i113 0
+R13
+R14
+Edecoder
+R1
+R3
+R4
+R5
+!i122 5
+R0
+Z25 8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/decoder.vhd
+Z26 FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/decoder.vhd
+l0
+L5 1
+Vb:OBUYjjVSbGK_zb5SCSa1
+!s100 ;FI;kf=P;8B`ZDWzKF<NB2
+R8
+33
+R17
+!i10b 1
+R22
+Z27 !s90 -reportprogress|300|-work|riscv|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/decoder.vhd|
+Z28 !s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/decoder.vhd|
+!i113 0
+R13
+R14
+Aa
+R3
+R4
+R5
+DEx4 work 7 decoder 0 22 b:OBUYjjVSbGK_zb5SCSa1
+!i122 5
+l21
+L19 21
+V1R^V6F6R7a2TVM6]Z[=[X3
+!s100 ``WFRn5a@cDH1SJ_5X4Lc0
+R8
+33
+R17
+!i10b 1
+R22
+R27
+R28
+!i113 0
+R13
+R14
+Einput_data_manager
+R1
+R2
+R3
+R4
+R5
+!i122 6
+R0
+Z29 8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/input_data_manager.vhd
+Z30 FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/input_data_manager.vhd
+l0
+L8 1
+V8=KM1ZfM=UTKPf>C0``gl0
+!s100 OBlNPEWP2<B5e[J[V8MAo1
+R8
+33
+R17
+!i10b 1
+R22
+Z31 !s90 -reportprogress|300|-work|riscv|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/input_data_manager.vhd|
+Z32 !s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/input_data_manager.vhd|
+!i113 0
+R13
+R14
+Aa
+R2
+R3
+R4
+R5
+DEx4 work 18 input_data_manager 0 22 8=KM1ZfM=UTKPf>C0``gl0
+!i122 6
+l21
+L17 64
+Vg=IB9Eg@=_S1dVUj?Uk8f2
+!s100 <GHzn;;aQDj0FODC^Nibc3
+R8
+33
+R17
+!i10b 1
+R22
+R31
+R32
+!i113 0
+R13
+R14
+Eoutput_data_manager
+R1
+R2
+R4
+R5
+!i122 7
+R0
+Z33 8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/output_data_manager.vhd
+Z34 FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/output_data_manager.vhd
+l0
+L7 1
+Vj[ZFA1bP4Vz4:a>@A18F60
+!s100 CTol[UeBiNXFMn3HTmj@i2
+R8
+33
+R17
+!i10b 1
+R22
+Z35 !s90 -reportprogress|300|-work|riscv|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/output_data_manager.vhd|
+Z36 !s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/output_data_manager.vhd|
+!i113 0
+R13
+R14
+Aa
+R2
+R4
+R5
+DEx4 work 19 output_data_manager 0 22 j[ZFA1bP4Vz4:a>@A18F60
+!i122 7
+l19
+L15 33
+VmaaiQLI^o4?17lDRYbe9m1
+!s100 EgW=VPj06=YC8ceDngAVo2
+R8
+33
+R17
+!i10b 1
+R22
+R35
+R36
+!i113 0
+R13
+R14
+Ppack_riscv32i_components
+Z37 DPx3 soc 14 pack_axi_types 0 22 4VVCS`i3beBibYACMn^<l1
+R2
+R4
+R5
+!i122 1
+R1
+R0
+8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/pack_RISCV32I_components.vhd
+FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/pack_RISCV32I_components.vhd
+l0
+L10 1
+VS_Z=0GomW]1[JJ0E1GO4e3
+!s100 ?]VCUWaiOkEfAK94fMbbd1
+R8
+33
+R9
+!i10b 1
+R10
+!s90 -reportprogress|300|-work|riscv|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/pack_RISCV32I_components.vhd|
+!s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/pack_RISCV32I_components.vhd|
+!i113 0
+R13
+R14
+Ppack_riscv32i_types
+R4
+R5
+!i122 0
+R1
+R0
+8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/pack_RISCV32I_types.vhd
+FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/pack_RISCV32I_types.vhd
+l0
+L4 1
+V2f88gz1N91=DnIl6fo]:R1
+!s100 1o9Fz7ZE8gPU<5XK1SJJ82
+R8
+33
+R9
+!i10b 1
+R10
+!s90 -reportprogress|300|-work|riscv|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/pack_RISCV32I_types.vhd|
+!s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/pack_RISCV32I_types.vhd|
+!i113 0
+R13
+R14
+Eregbank
+R1
+R3
+R4
+R5
+!i122 8
+R0
+Z38 8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/RegBank.vhd
+Z39 FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/RegBank.vhd
+l0
+L5 1
+VTeHZ?nH7ZEgzMC^FIXOXi0
+!s100 0iaQ8kP6d?l5S9::oW9l83
+R8
+33
+R17
+!i10b 1
+R22
+Z40 !s90 -reportprogress|300|-work|riscv|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/RegBank.vhd|
+Z41 !s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/RegBank.vhd|
+!i113 0
+R13
+R14
+Aa
+R3
+R4
+R5
+DEx4 work 7 regbank 0 22 TeHZ?nH7ZEgzMC^FIXOXi0
+!i122 8
+l30
+L24 27
+VoEEAP1ZKjMC6_`F9OQ@SW2
+!s100 ZTZ@knAhOj7XUV;egPM9=1
+R8
+33
+R17
+!i10b 1
+R22
+R40
+R41
+!i113 0
+R13
+R14
+Eriscv32i_core
+R1
+R37
+Z42 DPx5 riscv 24 pack_riscv32i_components 0 22 S_Z=0GomW]1[JJ0E1GO4e3
+R2
+R3
+R4
+R5
+!i122 10
+R0
+Z43 8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/RISCV32I_core.vhd
+Z44 FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/RISCV32I_core.vhd
+l0
+L9 1
+VEaHRzIZkF551[;idJGeId2
+!s100 PemEFVKUk:EV<zOG1cLGm3
+R8
+33
+R17
+!i10b 1
+R22
+Z45 !s90 -reportprogress|300|-work|riscv|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/RISCV32I_core.vhd|
+Z46 !s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/RISCV32I_core.vhd|
+!i113 0
+R13
+R14
+Aa
+R37
+R42
+R2
+R3
+R4
+R5
+DEx4 work 13 riscv32i_core 0 22 EaHRzIZkF551[;idJGeId2
+!i122 10
+l80
+L33 207
+V4K_d2bU3gKj5Sk7<^_dCC3
+!s100 M2H2jjCQL:1E>aYQQbkz<3
+R8
+33
+R17
+!i10b 1
+R22
+R45
+R46
+!i113 0
+R13
+R14
+Eriscv32i_core_axi
+R1
+R37
+R42
+R2
+R3
+R4
+R5
+!i122 11
+R0
+Z47 8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/RISCV32I_core_axi.vhd
+Z48 FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/RISCV32I_core_axi.vhd
+l0
+L12 1
+V<<ICEb;V^H0Rh>_=66jAi2
+!s100 KYmG=aWU^:lCld0NJBCfN0
+R8
+33
+Z49 !s110 1764839140
+!i10b 1
+R22
+Z50 !s90 -reportprogress|300|-work|riscv|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/RISCV32I_core_axi.vhd|
+!s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/RISCV32I_core_axi.vhd|
+!i113 0
+R13
+R14
+Aa
+R37
+R42
+R2
+R3
+R4
+R5
+DEx4 work 17 riscv32i_core_axi 0 22 <<ICEb;V^H0Rh>_=66jAi2
+!i122 11
+l95
+L72 195
+VQ1AzD3jKUkXaDnbLjikF]3
+!s100 k7fn^jIj;SZ<8c?eK67m90
+R8
+33
+R49
+!i10b 1
+R22
+R50
+Z51 !s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/RISCV32I_core_axi.vhd|
+!i113 0
+R13
+R14
+Etrace_generator
+R1
+Z52 DPx4 ieee 16 std_logic_textio 0 22 8]8<fKiYoHe;_IDO3kmNH2
+R3
+R4
+R5
+!i122 9
+R0
+Z53 8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/trace_generator.vhd
+Z54 FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/trace_generator.vhd
+l0
+L9 1
+Vbl]<Y:0LZ6Ao5@JoU]fdJ0
+!s100 6<IZLfjSC4?jjbGM3L@L20
+R8
+33
+R17
+!i10b 1
+R22
+Z55 !s90 -reportprogress|300|-work|riscv|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/trace_generator.vhd|
+Z56 !s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/riscv/trace_generator.vhd|
+!i113 0
+R13
+R14
+Aa
+R52
+R3
+R4
+R5
+DEx4 work 15 trace_generator 0 22 bl]<Y:0LZ6Ao5@JoU]fdJ0
+!i122 9
+l23
+L19 34
+VRH4EO4hU5>gO>flWWW=lQ3
+!s100 aom3?M7EM3Cgk9gTWbj730
+R8
+33
+R17
+!i10b 1
+R22
+R55
+R56
+!i113 0
+R13
+R14

@@ -1,0 +1,248 @@
+m255
+K4
+z2
+!s99 nomlopt
+!s11e vcom 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/MTi/Desktop/bearchitecture/be1/seance4/modelsim
+T_opt
+!s110 1759504904
+VHTRh8:b7U:;ola?hJDPT60
+04 10 1 work tb_decoder a 1
+=1-c0e4341c13cd-68dfea07-48-4754
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work RISCV -debugdb +acc
+tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+Econtroller
+Z1 w1758960840
+Z2 DPx5 riscv 19 pack_riscv32i_types 0 22 ieKOf;EBgLf<XBmT[;CTJ2
+Z3 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z4 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z5 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 3
+R0
+Z6 8C:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\controller.vhd
+Z7 FC:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\controller.vhd
+l0
+L7 1
+V_FVQSmc19NKEEk1AVK2e[2
+!s100 ^RT>AM6lc35DAJQ3XA_0Z2
+Z8 OL;C;2021.1;73
+32
+Z9 !s110 1759504901
+!i10b 1
+Z10 !s108 1759504901.000000
+Z11 !s90 -reportprogress|300|-work|riscv|-2002|-explicit|-vopt|-stats=none|C:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\controller.vhd|
+Z12 !s107 C:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\controller.vhd|
+!i113 0
+Z13 o-work riscv -2002 -explicit
+Z14 tExplicit 1 CvgOpt 0
+Aa
+R2
+R3
+R4
+R5
+DEx4 work 10 controller 0 22 _FVQSmc19NKEEk1AVK2e[2
+!i122 3
+l28
+L24 154
+VaEVZKU9jDLmOiPEGen2BO3
+!s100 2Lkb^Z[IhG8P_LGQ7DAY>2
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+Edecoder
+Z15 w1758959883
+R3
+R4
+R5
+!i122 2
+R0
+Z16 8C:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\decoder.vhd
+Z17 FC:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\decoder.vhd
+l0
+L5 1
+VB0OKhSO7GAciaS_4cgN=e3
+!s100 ;FI;kf=P;8B`ZDWzKF<NB2
+R8
+32
+R9
+!i10b 1
+R10
+Z18 !s90 -reportprogress|300|-work|RISCV|-2002|-explicit|-vopt|-stats=none|C:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\decoder.vhd|
+Z19 !s107 C:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\decoder.vhd|
+!i113 0
+Z20 o-work RISCV -2002 -explicit
+R14
+Aa
+R3
+R4
+R5
+DEx4 work 7 decoder 0 22 B0OKhSO7GAciaS_4cgN=e3
+!i122 2
+l21
+L19 29
+V6;AQH`P:bRKZX_jgOzHL43
+!s100 `O:cNUU596W0?kd@2:>hB0
+R8
+32
+R9
+!i10b 1
+R10
+R18
+R19
+!i113 0
+R20
+R14
+Ppack_riscv32i_components
+R2
+R4
+R5
+!i122 1
+Z21 w1758959410
+R0
+8C:/Users/MTi/Desktop/bearchitecture/be1/seance4/vhdl/riscv/pack_RISCV32I_components.vhd
+FC:/Users/MTi/Desktop/bearchitecture/be1/seance4/vhdl/riscv/pack_RISCV32I_components.vhd
+l0
+L7 1
+Vi6N3BJD82zn=H1EiE7oc<2
+!s100 >kH_`VSFioK1cfK_NZfY@3
+R8
+32
+R9
+!i10b 1
+R10
+!s90 -reportprogress|300|-work|RISCV|-2002|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance4/vhdl/riscv/pack_RISCV32I_components.vhd|
+!s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance4/vhdl/riscv/pack_RISCV32I_components.vhd|
+!i113 0
+R20
+R14
+Ppack_riscv32i_types
+R4
+R5
+!i122 0
+R21
+R0
+8C:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\pack_RISCV32I_types.vhd
+FC:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\pack_RISCV32I_types.vhd
+l0
+L4 1
+VieKOf;EBgLf<XBmT[;CTJ2
+!s100 @Mf`o?Qz^HiU29;G7zF:U1
+R8
+32
+R9
+!i10b 1
+!s108 1759504900.000000
+!s90 -reportprogress|300|-work|RISCV|-2002|-explicit|-vopt|-stats=none|C:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\pack_RISCV32I_types.vhd|
+!s107 C:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\pack_RISCV32I_types.vhd|
+!i113 0
+R20
+R14
+Etb_controller
+Z22 w1758960449
+Z23 DPx5 riscv 24 pack_riscv32i_components 0 22 i6N3BJD82zn=H1EiE7oc<2
+R2
+R4
+R5
+!i122 5
+R0
+Z24 8C:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\tb_controller.vhd
+Z25 FC:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\tb_controller.vhd
+l0
+L8 1
+V6i4kmgbUcO<AA18ffDcXf3
+!s100 [4Ej<@^M8=2]bV4UFgaK22
+R8
+32
+Z26 !s110 1759504902
+!i10b 1
+Z27 !s108 1759504902.000000
+Z28 !s90 -reportprogress|300|-work|riscv|-2002|-explicit|-vopt|-stats=none|C:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\tb_controller.vhd|
+Z29 !s107 C:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\tb_controller.vhd|
+!i113 0
+R13
+R14
+Aa
+R23
+R2
+R4
+R5
+DEx4 work 13 tb_controller 0 22 6i4kmgbUcO<AA18ffDcXf3
+!i122 5
+l29
+L11 147
+VE8J@JoUYAe]1AaaV4h^2R2
+!s100 n4Ve69BKLS5YRF2bBUm^X1
+R8
+32
+R26
+!i10b 1
+R27
+R28
+R29
+!i113 0
+R13
+R14
+Etb_decoder
+Z30 w1758962434
+R23
+R2
+R4
+R5
+!i122 4
+R0
+Z31 8C:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\tb_decoder.vhd
+Z32 FC:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\tb_decoder.vhd
+l0
+L8 1
+V:@>PknLVJg9;hnF8GJE810
+!s100 VDO^A`nn>hdgO1B:FR[L_1
+R8
+32
+R9
+!i10b 1
+R10
+Z33 !s90 -reportprogress|300|-work|RISCV|-2002|-explicit|-vopt|-stats=none|C:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\tb_decoder.vhd|
+Z34 !s107 C:\Users\MTi\Desktop\bearchitecture\be1\seance4\vhdl\riscv\tb_decoder.vhd|
+!i113 0
+R20
+R14
+Aa
+DEx15 riscv_reference 7 decoder 0 22 Pd5HVN3PU9eOQHCOfi]e]0
+R3
+DEx5 riscv 7 decoder 0 22 B0OKhSO7GAciaS_4cgN=e3
+R23
+R2
+R4
+R5
+DEx4 work 10 tb_decoder 0 22 :@>PknLVJg9;hnF8GJE810
+!i122 4
+l45
+L11 118
+Vk7e963FL<C:4B1>?15bO81
+!s100 AY8Q6YnO0J@<^72[;MI7E1
+R8
+32
+R26
+!i10b 1
+R10
+R33
+R34
+!i113 0
+R20
+R14

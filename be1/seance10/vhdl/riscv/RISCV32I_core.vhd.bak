@@ -1,0 +1,205 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.numeric_std.all;
+library RISCV;
+use RISCV.pack_RISCV32I_types.all;
+use RISCV.pack_RISCV32I_components.all;
+
+entity RISCV32I_core is
+   generic(
+      PC_START_ADDRESS : std_logic_vector(32-1 downto 0) := x"0000_0000"
+   );
+   port(
+      --Controls
+      reset       : in  std_logic;
+      clk         : in  std_logic; 
+      enable_PC   : in  std_logic;
+      enable_RB   : in  std_logic;
+      --Instructions Bus 
+      IAddr       : out std_logic_vector(32-1 downto 2); 
+      IData       : in  std_logic_vector(32-1 downto 0); 
+      --Data Bus
+      DBE         : out std_logic_vector( 4-1 downto 0);
+      DAddr       : out std_logic_vector(32-1 downto 2); 
+      DRead       : out std_logic;
+      DWrite      : out std_logic;
+      DData_out   : out std_logic_vector(32-1 downto 0);
+      DData_in    : in  std_logic_vector(32-1 downto 0)
+   );
+end entity;
+
+architecture a of RISCV32I_core is
+   signal decoded_inst   : tinstruction;
+   signal PC             : std_logic_vector(32-1 downto 0);
+   signal NPC            : std_logic_vector(32-1 downto 0);
+   signal inst           : std_logic_vector(32-1 downto 0);
+   signal rs1a           : std_logic_vector( 5-1 downto 0);
+   signal rs1d           : std_logic_vector(32-1 downto 0);
+   signal rs2a           : std_logic_vector( 5-1 downto 0);
+   signal rs2d           : std_logic_vector(32-1 downto 0);
+   signal rda            : std_logic_vector( 5-1 downto 0);
+   signal rdd            : std_logic_vector(32-1 downto 0);
+   signal rdd_select     : integer range 0 to 1;
+   signal immI           : std_logic_vector(32-1 downto 0);
+   signal immS           : std_logic_vector(32-1 downto 0);
+   signal immB           : std_logic_vector(32-1 downto 0);
+   signal immU           : std_logic_vector(32-1 downto 0);
+   signal immJ           : std_logic_vector(32-1 downto 0);
+   signal reg_write      : std_logic;
+   
+   signal PCrs1d_select  : integer range 0 to 1;
+   signal PCrs1d         : std_logic_vector(32-1 downto 0);
+   signal imm4BJI_select : integer range 0 to 3;
+   signal imm4BJI        : std_logic_vector(32-1 downto 0);
+   signal A_select       : integer range 0 to 1;
+   signal A              : std_logic_vector(32-1 downto 0);
+   signal B_select       : integer range 0 to 4;
+   signal B              : std_logic_vector(32-1 downto 0);
+   
+   signal op             : toperation;
+   signal C              : std_logic_vector(32-1 downto 0);
+   signal BE             : std_logic_vector( 4-1 downto 0);
+   signal data_out       : std_logic_vector(32-1 downto 0);
+   signal data_in        : std_logic_vector(32-1 downto 0);
+   signal data_in1       : std_logic_vector(32-1 downto 0);
+   
+   signal addr           : std_logic_vector(32-1 downto 0);
+   signal result         : std_logic_vector(32-1 downto 0);
+   signal data_read      : std_logic;
+   signal data_write     : std_logic;
+begin
+   --Instruction interface
+   IAddr <= PC(31 downto 2);
+   inst  <= IData;
+   
+   --Data interface
+   DBE       <= BE;
+   Daddr     <= addr(31 downto 2);
+   DRead     <= data_read;
+   DWrite    <= data_write;
+   DData_out <= data_out;
+   data_in   <= DData_in;
+   
+   --Controller (U0)
+   U0: controller
+   port map(
+      inst            => inst,
+      C               => C,
+      decoded_inst    => decoded_inst,
+      reg_write       => reg_write,
+      PCrs1d_select   => PCrs1d_select,
+      imm4BJI_select  => imm4BJI_select,
+      A_select        => A_select,
+      B_select        => B_select,
+      op              => op,
+      data_write      => data_write,
+      data_read       => data_read,
+      rdd_select      => rdd_select
+   );
+   
+   --PC (U1) - Utilisation d'un process pour le registre PC
+   process(clk, reset)
+   begin
+      if reset = '1' then
+         PC <= PC_START_ADDRESS;
+      elsif rising_edge(clk) then
+         if enable_PC = '1' then
+            PC <= NPC;
+         end if;
+      end if;
+   end process;
+   
+   --Decoder (U2)
+   U2: decoder
+   port map(
+      inst  => inst,
+      rs1a  => rs1a,
+      rs2a  => rs2a,
+      rda   => rda,
+      immI  => immI,
+      immS  => immS,
+      immB  => immB,
+      immU  => immU,
+      immJ  => immJ
+   );
+   
+   --Register bank (U3)
+   U3: RegBank
+   port map(
+      reset      => reset,
+      clk        => clk,
+      enable     => enable_RB,
+      rs1a       => rs1a,
+      rs2a       => rs2a,
+      rda        => rda,
+      rs1d       => rs1d,
+      rs2d       => rs2d,
+      rdd        => rdd,
+      reg_write  => reg_write
+   );
+   
+   --Multiplexor PCrs1d_select (MUX 2:1)
+   PCrs1d <= PC when PCrs1d_select = 0 else rs1d;
+   
+   --Multiplexor imm4BJI_select (MUX 4:1)
+   with imm4BJI_select select
+      imm4BJI <= x"00000004" when 0,
+                 immB        when 1,
+                 immJ        when 2,
+                 immI        when 3,
+                 x"00000000" when others;
+   
+   --Multiplexor A_select (MUX 2:1)
+   A <= rs1d when A_select = 0 else PC;
+   
+   --Multiplexor B_select (MUX 5:1)
+   with B_select select
+      B <= rs2d when 0,
+           immI when 1,
+           immS when 2,
+           immU when 3,
+           PC   when 4,
+           x"00000000" when others;
+   
+   --Arithmetic and logic unit (U4)
+   U4: alu
+   port map(
+      A    => A,
+      B    => B,
+      op   => op,
+      C    => C
+   );
+   
+   --Address calculation (adder for NPC)
+   addr <= std_logic_vector(unsigned(PCrs1d) + unsigned(imm4BJI));
+   NPC  <= addr;
+   
+   --BE generation (U5)
+   U5: BE_generator
+   port map(
+      inst => inst,
+      addr => addr,
+      BE   => BE
+   );
+   
+   --Output data formatting (U6)
+   U6: output_data_manager
+   port map(
+      inst     => inst,
+      rs2d     => rs2d,
+      data_out => data_out
+   );
+   
+   --Input data formatting
+   input_data_mgr: input_data_manager
+   port map(
+      inst     => inst,
+      data_in  => data_in,
+      data_out => data_in1
+   );
+   
+   --Result multiplexor (rdd_select)
+   result <= C when rdd_select = 0 else data_in1;
+   rdd    <= result;
+   
+end a;

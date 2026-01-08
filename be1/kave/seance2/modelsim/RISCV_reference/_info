@@ -1,0 +1,123 @@
+m255
+K4
+z2
+!s11e MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dF:/2021-2022/3AGE2/BE1_GR2/modelsim
+Ealu
+Z0 w1664444708
+Z1 DPx5 riscv 19 pack_riscv32i_types 0 22 b]N;BI5PZbY248i3]kKDd3
+Z2 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 22
+Z5 dJ:/2025-2026/3age2/BE1/Preparation/BE1/seance2/modelsim
+Z6 8J:/2025-2026/3age2/BE1/Preparation/BE1/seance2/vhdl_reference/riscv/ALU.vhd
+Z7 FJ:/2025-2026/3age2/BE1/Preparation/BE1/seance2/vhdl_reference/riscv/ALU.vhd
+l0
+L8 1
+VjmnG_IF`9=6kbSh_=KX^h2
+!s100 oVc3k1@Mjb22Q>C@oYgb[2
+Z8 OL;C;2021.1;73
+32
+Z9 !s110 1757503617
+!i10b 1
+Z10 !s108 1757503617.000000
+Z11 !s90 -reportprogress|300|-work|RISCV_reference|-2002|-explicit|-vopt|-stats=none|J:/2025-2026/3age2/BE1/Preparation/BE1/seance2/vhdl_reference/riscv/ALU.vhd|
+Z12 !s107 J:/2025-2026/3age2/BE1/Preparation/BE1/seance2/vhdl_reference/riscv/ALU.vhd|
+!i113 0
+Z13 o-work RISCV_reference -2002 -explicit
+Z14 tExplicit 1 CvgOpt 0
+Aa
+R1
+R2
+R3
+R4
+Z15 DEx4 work 3 alu 0 22 jmnG_IF`9=6kbSh_=KX^h2
+!i122 22
+l20
+Z16 L17 48
+Z17 VIBL6W4_bfc@N[RW8k?dmE1
+Z18 !s100 gi4UVaf9UT:;G`UGim``i1
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+Eregbank
+Z19 w1757499511
+R2
+R3
+R4
+!i122 21
+R5
+Z20 8J:/2025-2026/3age2/BE1/Preparation/BE1/seance2/vhdl_reference/riscv/RegBank.vhd
+Z21 FJ:/2025-2026/3age2/BE1/Preparation/BE1/seance2/vhdl_reference/riscv/RegBank.vhd
+l0
+L5 1
+Vi1VYN:Ie=6M3hQfm`2dUc0
+!s100 0iaQ8kP6d?l5S9::oW9l83
+R8
+32
+R9
+!i10b 1
+R10
+Z22 !s90 -reportprogress|300|-work|RISCV_reference|-2002|-explicit|-vopt|-stats=none|J:/2025-2026/3age2/BE1/Preparation/BE1/seance2/vhdl_reference/riscv/RegBank.vhd|
+Z23 !s107 J:/2025-2026/3age2/BE1/Preparation/BE1/seance2/vhdl_reference/riscv/RegBank.vhd|
+!i113 0
+R13
+R14
+Aa
+R2
+R3
+R4
+Z24 DEx4 work 7 regbank 0 22 i1VYN:Ie=6M3hQfm`2dUc0
+!i122 21
+l30
+L24 27
+V@26S??=1C=^ID[9f0RQl03
+!s100 4Odn6oCQTj@J6A_i=ZF0:1
+R8
+32
+R9
+!i10b 1
+R10
+R22
+R23
+!i113 0
+R13
+R14
+Ab
+R2
+R3
+R4
+R24
+!i122 13
+l61
+L55 28
+VWUmS>Bb=Mk:W=`Ao`iFzl0
+!s100 CG:dn1M:mfDa_1HR^oQTI0
+OL;C;2020.4;71
+32
+!s110 1664445538
+!i10b 1
+!s108 1664445538.000000
+!s90 -reportprogress|300|-work|RISCV_reference|-2002|-explicit|-vopt|-stats=none|F:/2022-2023/3age2/BE1/riscv2/vhdl_reference/riscv/RegBank.vhd|
+!s107 F:/2022-2023/3age2/BE1/riscv2/vhdl_reference/riscv/RegBank.vhd|
+!i113 0
+R13
+R14
+dF:/2022-2023/3age2/BE1/riscv2/modelsim
+FF:/2022-2023/3age2/BE1/riscv2/vhdl_reference/riscv/RegBank.vhd
+w1664441717
+8F:/2022-2023/3age2/BE1/riscv2/vhdl_reference/riscv/RegBank.vhd

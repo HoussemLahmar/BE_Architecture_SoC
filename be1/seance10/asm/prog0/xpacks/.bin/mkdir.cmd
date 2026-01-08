@@ -1,0 +1,9 @@
+@ECHO off
+GOTO start
+:find_dp0
+SET dp0=%~dp0
+EXIT /b
+:start
+SETLOCAL
+CALL :find_dp0
+"C:\Users\MTi\AppData\Roaming\xPacks\@xpack-dev-tools\windows-build-tools\4.4.1-3.1\.content\bin\mkdir.exe"   %*

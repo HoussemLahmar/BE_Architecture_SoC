@@ -1,0 +1,218 @@
+m255
+K4
+z2
+!s99 nomlopt
+!s11e vcom 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/MTi/Desktop/bearchitecture/be1/seance10/modelsim
+T_opt
+!s110 1764839145
+Va6IS=BTeWz4a[BX6jE<IQ0
+04 9 1 work tb_system a 1
+=1-c0e4341c13cd-69314ee7-236-3a70
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work soc -debugdb +acc
+tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+Ebus_axi_1x16
+Z1 w1764830655
+Z2 DPx3 soc 14 pack_axi_types 0 22 4VVCS`i3beBibYACMn^<l1
+Z3 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z4 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z5 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 1
+R0
+Z6 8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/bus_axi_1x16.vhd
+Z7 FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/bus_axi_1x16.vhd
+l0
+L8 1
+VT`NMG98N_N=D^<a]g01NY0
+!s100 Gg;C_Ke7hP]gXWmJ2G6hz2
+Z8 OL;C;2021.1;73
+33
+Z9 !s110 1764839140
+!i10b 1
+Z10 !s108 1764839140.000000
+Z11 !s90 -reportprogress|300|-work|soc|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/bus_axi_1x16.vhd|
+Z12 !s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/bus_axi_1x16.vhd|
+!i113 0
+Z13 o-work soc -2008 -explicit
+Z14 tExplicit 1 CvgOpt 0
+Aa
+R2
+R3
+R4
+R5
+DEx4 work 12 bus_axi_1x16 0 22 T`NMG98N_N=D^<a]g01NY0
+!i122 1
+l92
+L63 135
+VFRO68RMO@LiI_GTcSzLmc3
+!s100 ?INXa1ooF[N51a0KX]:RN1
+R8
+33
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+Ppack_axi_types
+R4
+R5
+!i122 0
+R1
+R0
+8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/pack_axi_types.vhd
+FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/pack_axi_types.vhd
+l0
+L4 1
+V4VVCS`i3beBibYACMn^<l1
+!s100 H]9NML<@P3l<IC2IQfme_2
+R8
+33
+!s110 1764839138
+!i10b 1
+!s108 1764839138.000000
+!s90 -reportprogress|300|-work|soc|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/pack_axi_types.vhd|
+!s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/pack_axi_types.vhd|
+!i113 0
+R13
+R14
+Ppack_soc_components
+R2
+R4
+R5
+!i122 2
+R1
+R0
+8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/pack_soc_components.vhd
+FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/pack_soc_components.vhd
+l0
+L7 1
+VeXihaloXca6:Mjbm]@lm`3
+!s100 Vi;FHM7AiKb<PzF:50o=60
+R8
+33
+Z15 !s110 1764839141
+!i10b 1
+Z16 !s108 1764839141.000000
+!s90 -reportprogress|300|-work|soc|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/pack_soc_components.vhd|
+!s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/pack_soc_components.vhd|
+!i113 0
+R13
+R14
+Esystem
+R1
+Z17 DPx3 soc 19 pack_soc_components 0 22 eXihaloXca6:Mjbm]@lm`3
+Z18 DPx5 copro 21 pack_copro_components 0 22 9]3jUg9o1W?MQ81l1g>S]0
+Z19 DPx4 gpio 20 pack_gpio_components 0 22 RKnaO[1CPIWG]mLR^KNRJ3
+Z20 DPx4 uart 20 pack_uart_components 0 22 TNNXO9DMSI6AVWTo@JkXn2
+Z21 DPx6 memory 22 pack_memory_components 0 22 WKf:EY6l>5B<84Z^eFOdk3
+R2
+Z22 DPx5 riscv 19 pack_riscv32i_types 0 22 2f88gz1N91=DnIl6fo]:R1
+Z23 DPx5 riscv 24 pack_riscv32i_components 0 22 S_Z=0GomW]1[JJ0E1GO4e3
+R3
+R4
+R5
+!i122 3
+R0
+Z24 8C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/system.vhd
+Z25 FC:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/system.vhd
+l0
+L24 1
+VV?J<4_2<E[Q=g`H>ae5>02
+!s100 M1^kGV?h@LC@FbgH]63Gk1
+R8
+33
+R15
+!i10b 1
+R16
+Z26 !s90 -reportprogress|300|-work|soc|-2008|-explicit|-vopt|-stats=none|C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/system.vhd|
+Z27 !s107 C:/Users/MTi/Desktop/bearchitecture/be1/seance10/vhdl/soc/system.vhd|
+!i113 0
+R13
+R14
+Aa
+R17
+R18
+R19
+R20
+R21
+R2
+R22
+R23
+R3
+R4
+R5
+DEx4 work 6 system 0 22 V?J<4_2<E[Q=g`H>ae5>02
+!i122 3
+l241
+L49 566
+V`P`j[NKP7A1XzoHhL;m`[0
+!s100 GoenciLN2M_TXolAToMSb0
+R8
+33
+R15
+!i10b 1
+R16
+R26
+R27
+!i113 0
+R13
+R14
+Etb_system
+Z28 w1764839051
+R2
+R17
+R3
+R4
+R5
+!i122 4
+R0
+Z29 8C:\Users\MTi\Desktop\bearchitecture\be1\seance10\vhdl\soc\tb_system.vhd
+Z30 FC:\Users\MTi\Desktop\bearchitecture\be1\seance10\vhdl\soc\tb_system.vhd
+l0
+L8 1
+V]=KHgHz_zH:=O_>HRadF33
+!s100 FK22<4:c2^@0n017[:0hW3
+R8
+33
+Z31 !s110 1764839142
+!i10b 1
+R16
+Z32 !s90 -reportprogress|300|-work|soc|-2008|-explicit|-vopt|-stats=none|C:\Users\MTi\Desktop\bearchitecture\be1\seance10\vhdl\soc\tb_system.vhd|
+Z33 !s107 C:\Users\MTi\Desktop\bearchitecture\be1\seance10\vhdl\soc\tb_system.vhd|
+!i113 0
+R13
+R14
+Aa
+R2
+R17
+R3
+R4
+R5
+DEx4 work 9 tb_system 0 22 ]=KHgHz_zH:=O_>HRadF33
+!i122 4
+l30
+L18 45
+V[cZA_HPf4XfCI?[2Q6:^V1
+!s100 ai<=<jn5TJgKRJYBWhZE:3
+R8
+33
+R31
+!i10b 1
+R16
+R32
+R33
+!i113 0
+R13
+R14

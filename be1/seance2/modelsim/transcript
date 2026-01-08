@@ -1,0 +1,278 @@
+# Reading pref.tcl
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# OpenFile C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf
+# Loading project modelsim
+# Compile of pack_RISCV32I_types.vhd was successful.
+# Compile of pack_RISCV32I_components.vhd was successful.
+# 2 compiles, 0 failed with no errors.
+# Compile of alu.vhd was successful.
+# Compile of alu.vhd was successful.
+# Compile of alu.vhd was successful.
+# Compile of tb_alu.vhd was successful.
+do sim
+# Cannot open macro file: sim
+do sim_alu.do
+# Compile of pack_RISCV32I_types.vhd was successful.
+# Compile of pack_RISCV32I_components.vhd was successful.
+# Compile of RegBank.vhd was successful.
+# Compile of tb_RegBank.vhd was successful.
+# Compile of alu.vhd was successful.
+# Compile of tb_alu.vhd failed with 4 errors.
+# 6 compiles, 1 failed with 4 errors.
+# vsim -voptargs="+acc" -debugDB RISCV.tb_alu 
+# Start time: 16:24:20 on Sep 19,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vsim-8611) Generating debug db.
+# ** Error: (vopt-13130) Failed to find design unit tb_alu.
+#         Searched libraries:
+#             work
+#             RISCV
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=0.
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./sim_alu.do PAUSED at line 20
+# Compile of tb_alu.vhd failed with 4 errors.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 2
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+do sim_alu.do
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# End time: 16:25:14 on Sep 19,2025, Elapsed time: 0:00:54
+# Errors: 7, Warnings: 11
+# Compile of pack_RISCV32I_types.vhd was successful.
+# Compile of pack_RISCV32I_components.vhd was successful.
+# Compile of RegBank.vhd was successful.
+# Compile of tb_RegBank.vhd was successful.
+# Compile of alu.vhd was successful.
+# Compile of tb_alu.vhd failed with 4 errors.
+# 6 compiles, 1 failed with 4 errors.
+# vsim -voptargs="+acc" -debugDB RISCV.tb_alu 
+# Start time: 16:25:15 on Sep 19,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vsim-8611) Generating debug db.
+# ** Error: (vopt-13130) Failed to find design unit tb_alu.
+#         Searched libraries:
+#             work
+#             RISCV
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=0.
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./sim_alu.do PAUSED at line 20
+# Compile of tb_alu.vhd failed with 4 errors.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# Compile of tb_alu.vhd failed with 4 errors.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# Compile of tb_alu.vhd failed with 4 errors.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# Compile of RegBank.vhd was successful.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# Compile of pack_RISCV32I_types.vhd was successful.
+# Compile of pack_RISCV32I_components.vhd was successful.
+# Compile of RegBank.vhd was successful.
+# Compile of tb_RegBank.vhd was successful.
+# Compile of alu.vhd was successful.
+# Compile of tb_alu.vhd failed with 4 errors.
+# 6 compiles, 1 failed with 4 errors.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# Compile of pack_RISCV32I_types.vhd was successful.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# Compile of pack_RISCV32I_components.vhd was successful.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# $
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# Compile of alu.vhd was successful.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# Compile of pack_RISCV32I_types.vhd was successful.
+# ** Error: Acs sdne.
+# $
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# Compile of pack_RISCV32I_components.vhd was successful.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# Compile of alu.vhd was successful.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# Compile of alu.vhd was successful.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# Compile of tb_alu.vhd was successful.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+do sim_alu.do
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# End time: 16:30:12 on Sep 19,2025, Elapsed time: 0:04:57
+# Errors: 35, Warnings: 18
+# Compile of pack_RISCV32I_types.vhd was successful.
+# Compile of pack_RISCV32I_components.vhd was successful.
+# Compile of RegBank.vhd was successful.
+# Compile of tb_RegBank.vhd was successful.
+# Compile of alu.vhd was successful.
+# Compile of tb_alu.vhd failed with 4 errors.
+# 6 compiles, 1 failed with 4 errors.
+# vsim -voptargs="+acc" -debugDB RISCV.tb_alu 
+# Start time: 16:30:13 on Sep 19,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vsim-8611) Generating debug db.
+# ** Error: (vopt-13130) Failed to find design unit tb_alu.
+#         Searched libraries:
+#             work
+#             RISCV
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=0.
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./sim_alu.do PAUSED at line 20
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+do sim_alu.do
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim/modelsim.mpf).  File can not be renamed.
+# End time: 16:30:51 on Sep 19,2025, Elapsed time: 0:00:38
+# Errors: 5, Warnings: 3
+# Compile of pack_RISCV32I_types.vhd was successful.
+# Compile of pack_RISCV32I_components.vhd was successful.
+# Compile of RegBank.vhd was successful.
+# Compile of tb_RegBank.vhd was successful.
+# Compile of alu.vhd was successful.
+# Compile of tb_alu.vhd was successful.
+# 6 compiles, 0 failed with no errors.
+# vsim -voptargs="+acc" -debugDB RISCV.tb_alu 
+# Start time: 16:30:53 on Sep 19,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vsim-8611) Generating debug db.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.pack_riscv32i_types
+# Loading work.pack_riscv32i_components
+# Loading work.tb_alu(a)#1
+# Loading work.alu(a)#1
+# Loading riscv_reference.alu(a)#1
+# ** Note: (vsim-8900) Creating design debug database vsim.dbg.
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_alu/DUT_reference
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_alu/DUT
+# ** Note: All ALU tests completed successfully!
+#    Time: 1600 ns  Iteration: 0  Instance: /tb_alu

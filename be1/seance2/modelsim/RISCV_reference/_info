@@ -1,0 +1,148 @@
+m255
+K4
+z2
+!s11e MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dF:/2021-2022/3AGE2/BE1_GR2/modelsim
+Ealu
+Z0 w1758295231
+Z1 DPx5 riscv 19 pack_riscv32i_types 0 22 dHS]d1c]TGlAYfkN<2f0h3
+Z2 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 32
+Z5 dC:/Users/Abdelkerim/Desktop/BE1/seance2/modelsim
+Z6 8C:/Users/Abdelkerim/Desktop/BE1/seance2/vhdl/riscv/ALU.vhd
+Z7 FC:/Users/Abdelkerim/Desktop/BE1/seance2/vhdl/riscv/ALU.vhd
+l0
+L8 1
+Vk:o@PLT96c@3RJP>`o3E;3
+!s100 VOai><bk4S9?jz[UY`EbW3
+Z8 OL;C;2021.1;73
+32
+Z9 !s110 1758295813
+!i10b 1
+Z10 !s108 1758295813.000000
+Z11 !s90 -reportprogress|300|-work|RISCV_reference|-2002|-explicit|-vopt|-stats=none|C:/Users/Abdelkerim/Desktop/BE1/seance2/vhdl/riscv/ALU.vhd|
+Z12 !s107 C:/Users/Abdelkerim/Desktop/BE1/seance2/vhdl/riscv/ALU.vhd|
+!i113 0
+Z13 o-work RISCV_reference -2002 -explicit
+Z14 tExplicit 1 CvgOpt 0
+Aa
+R1
+R2
+R3
+R4
+Z15 DEx4 work 3 alu 0 22 k:o@PLT96c@3RJP>`o3E;3
+!i122 32
+l18
+Z16 L17 78
+Z17 V8z:]NkNLYoS39o_gnD[hb0
+Z18 !s100 3;LK6PVhCCm[?mJFO<TUW1
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+Eregbank
+Z19 w1757499511
+R2
+R3
+R4
+!i122 21
+Z20 dJ:/2025-2026/3age2/BE1/Preparation/BE1/seance2/modelsim
+Z21 8J:/2025-2026/3age2/BE1/Preparation/BE1/seance2/vhdl_reference/riscv/RegBank.vhd
+Z22 FJ:/2025-2026/3age2/BE1/Preparation/BE1/seance2/vhdl_reference/riscv/RegBank.vhd
+l0
+L5 1
+Vi1VYN:Ie=6M3hQfm`2dUc0
+!s100 0iaQ8kP6d?l5S9::oW9l83
+R8
+32
+Z23 !s110 1757503617
+!i10b 1
+Z24 !s108 1757503617.000000
+Z25 !s90 -reportprogress|300|-work|RISCV_reference|-2002|-explicit|-vopt|-stats=none|J:/2025-2026/3age2/BE1/Preparation/BE1/seance2/vhdl_reference/riscv/RegBank.vhd|
+Z26 !s107 J:/2025-2026/3age2/BE1/Preparation/BE1/seance2/vhdl_reference/riscv/RegBank.vhd|
+!i113 0
+R13
+R14
+Aa
+R2
+R3
+R4
+Z27 DEx4 work 7 regbank 0 22 i1VYN:Ie=6M3hQfm`2dUc0
+!i122 21
+l30
+L24 27
+V@26S??=1C=^ID[9f0RQl03
+!s100 4Odn6oCQTj@J6A_i=ZF0:1
+R8
+32
+R23
+!i10b 1
+R24
+R25
+R26
+!i113 0
+R13
+R14
+Ab
+R2
+R3
+R4
+R27
+!i122 13
+l61
+L55 28
+VWUmS>Bb=Mk:W=`Ao`iFzl0
+!s100 CG:dn1M:mfDa_1HR^oQTI0
+OL;C;2020.4;71
+32
+!s110 1664445538
+!i10b 1
+!s108 1664445538.000000
+!s90 -reportprogress|300|-work|RISCV_reference|-2002|-explicit|-vopt|-stats=none|F:/2022-2023/3age2/BE1/riscv2/vhdl_reference/riscv/RegBank.vhd|
+!s107 F:/2022-2023/3age2/BE1/riscv2/vhdl_reference/riscv/RegBank.vhd|
+!i113 0
+R13
+R14
+dF:/2022-2023/3age2/BE1/riscv2/modelsim
+FF:/2022-2023/3age2/BE1/riscv2/vhdl_reference/riscv/RegBank.vhd
+w1664441717
+8F:/2022-2023/3age2/BE1/riscv2/vhdl_reference/riscv/RegBank.vhd
+Etb_alu
+w1758295359
+DPx5 riscv 24 pack_riscv32i_components 0 22 8S3dbEhZkgLZ4codQSe1`1
+R1
+R2
+R3
+R4
+!i122 28
+R5
+8C:/Users/Abdelkerim/Desktop/BE1/seance2/vhdl/riscv/tb_ALU.vhd
+FC:/Users/Abdelkerim/Desktop/BE1/seance2/vhdl/riscv/tb_ALU.vhd
+l0
+L11 1
+VE14LSRf8N][SDENm@hfJb3
+!s100 DFhNaLjF0W?haD0o<8d]m3
+R8
+32
+!s110 1758295572
+!i10b 1
+!s108 1758295572.000000
+!s90 -reportprogress|300|-work|RISCV_reference|-2002|-explicit|-vopt|-stats=none|C:/Users/Abdelkerim/Desktop/BE1/seance2/vhdl/riscv/tb_ALU.vhd|
+!s107 C:/Users/Abdelkerim/Desktop/BE1/seance2/vhdl/riscv/tb_ALU.vhd|
+!i113 0
+R13
+R14

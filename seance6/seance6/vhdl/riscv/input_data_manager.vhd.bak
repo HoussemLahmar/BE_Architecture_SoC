@@ -1,0 +1,33 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.numeric_std.all;
+
+library RISCV;
+use RISCV.pack_RISCV32I_types.all;
+
+entity input_data_manager is
+	port(
+      inst     : in  std_logic_vector(32-1 downto 0);
+      BE       : in  std_logic_vector( 4-1 downto 0);
+      data_in  : in  std_logic_vector(32-1 downto 0);
+      data_out : out std_logic_vector(32-1 downto 0)
+	);
+end entity;
+
+architecture a of input_data_manager is
+
+   signal funct3   : std_logic_vector(3-1 downto 0);
+
+begin
+
+   funct3 <= inst(14 downto 12);
+
+   process(funct3,BE,data_in)
+   begin
+      case (funct3) is
+         -- Compléter ici
+         -- ...
+      end case;
+   end process;
+
+end a;

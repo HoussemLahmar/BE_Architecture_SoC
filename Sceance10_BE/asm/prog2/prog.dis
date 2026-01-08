@@ -1,0 +1,63 @@
+
+prog.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .program:
+
+00000000 <_start>:
+   0:	20000517          	auipc	a0,0x20000
+   4:	00050513          	mv	a0,a0
+   8:	30000617          	auipc	a2,0x30000
+   c:	ff860613          	addi	a2,a2,-8 # 30000000 <uart_rx>
+  10:	00060a03          	lb	s4,0(a2)
+  14:	01450023          	sb	s4,0(a0) # 20000000 <message_recu>
+  18:	00060a03          	lb	s4,0(a2)
+  1c:	014500a3          	sb	s4,1(a0)
+  20:	00060a03          	lb	s4,0(a2)
+  24:	01450123          	sb	s4,2(a0)
+  28:	00060a03          	lb	s4,0(a2)
+  2c:	014501a3          	sb	s4,3(a0)
+  30:	00060a03          	lb	s4,0(a2)
+  34:	01450223          	sb	s4,4(a0)
+  38:	00060a03          	lb	s4,0(a2)
+  3c:	014502a3          	sb	s4,5(a0)
+  40:	00060a03          	lb	s4,0(a2)
+  44:	01450323          	sb	s4,6(a0)
+  48:	00060a03          	lb	s4,0(a2)
+  4c:	014503a3          	sb	s4,7(a0)
+  50:	00060a03          	lb	s4,0(a2)
+  54:	01450423          	sb	s4,8(a0)
+  58:	00060a03          	lb	s4,0(a2)
+  5c:	014504a3          	sb	s4,9(a0)
+
+00000060 <end>:
+  60:	0000006f          	j	60 <end>
+
+Disassembly of section .constants:
+
+10000000 <vide>:
+10000000:	0000                	.insn	2, 0x0000
+	...
+
+Disassembly of section .uart:
+
+30000000 <uart_rx>:
+	...
+
+30000001 <uart_tx>:
+	...
+
+Disassembly of section .riscv.attributes:
+
+00000000 <.riscv.attributes>:
+   0:	1941                	.insn	2, 0x1941
+   2:	0000                	.insn	2, 0x0000
+   4:	7200                	.insn	2, 0x7200
+   6:	7369                	.insn	2, 0x7369
+   8:	01007663          	bgeu	zero,a6,14 <_start+0x14>
+   c:	0000000f          	fence	unknown,unknown
+  10:	7205                	.insn	2, 0x7205
+  12:	3376                	.insn	2, 0x3376
+  14:	6932                	.insn	2, 0x6932
+  16:	7032                	.insn	2, 0x7032
+  18:	0031                	.insn	2, 0x0031
